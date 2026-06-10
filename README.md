@@ -1,6 +1,6 @@
 # Klyra Your Personal AI Voice Assistant
 
-> **Live Demo [voicecommandassistant.streamlit.app](https://voicecommandassistant.streamlit.app/)**
+> **Live Demo ([https://voicecommandassistant.streamlit.app/](https://ai-powered-voice-command-assistant.streamlit.app/))**
 
 Klyra is a real-time, emotion-aware AI voice assistant built with Streamlit. Speak or type Klyra listens, understands how you feel, and responds with a warm, human-like voice in multiple languages.
 
